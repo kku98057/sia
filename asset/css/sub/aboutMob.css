@@ -1,0 +1,141 @@
+@media all and (max-width: 1100px) {
+  .keyvisual {
+    height: 100vh;
+  }
+  .container {
+    max-width: 816px;
+    padding: 0 24px;
+  }
+  .commonTitle_h {
+    font-size: 30px;
+  }
+  .commonTitle_p {
+    margin: 3.66% 0;
+    font-size: 18px;
+  }
+
+  /* about */
+  .about {
+    padding-top: 50px;
+  }
+  .about_title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 0;
+  }
+  .about_title_h {
+    font-size: 34px;
+  }
+  .about_title_p {
+    font-size: 14px;
+  }
+  .about_title_p br {
+    display: none;
+  }
+  .about_contents {
+    height: 100vh;
+  }
+  .about_contents_wrap {
+    height: 100%;
+  }
+  .about_content {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #010101;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .about_content:nth-child(2),
+  .about_content:nth-child(3) {
+    opacity: 0;
+  }
+  .about_content_title,
+  .about_content_text {
+    overflow: hidden;
+  }
+  .about_content_title_h,
+  .about_content_text_p {
+    text-align: center;
+    overflow: hidden;
+  }
+  .about_content_title_h br,
+  .about_content_text_p br {
+    display: block;
+  }
+  /* rending */
+  .rending_content_wrap {
+    gap: 11px;
+  }
+  .rending_content {
+    margin-bottom: 50px;
+  }
+  .rending_content_1 {
+    margin-bottom: 300px;
+  }
+  .rending_right_title_h {
+    font-size: 30px;
+  }
+  .rending_right_title_p {
+    margin-top: 11px;
+  }
+  .rending_right_title_p {
+    font-size: 12px;
+  }
+  .rending2_right_texts_h {
+    font-size: 24px;
+  }
+  .rending2_right_texts_p {
+    font-size: 14px;
+  }
+  .siaSvg {
+    position: relative;
+    top: 13%;
+  }
+  .svg {
+    width: 100%;
+  }
+  .rending2_content_wrap {
+    flex-direction: column;
+  }
+  .rending2_left {
+    order: 0;
+  }
+  .rending2_right {
+    order: 1;
+  }
+  .rending2_left .svg {
+    position: relative;
+    transform: translate(0, 60%);
+    max-width: 360px;
+    width: 100%;
+  }
+  .rending2_left .openapiSvg {
+    max-width: 100%;
+  }
+  .rending2_left .blockchainSvg {
+    max-width: 100%;
+  }
+  .rending2_left .sbtSvg,
+  .rending2_left .cloudSvg {
+    max-width: 180px;
+  }
+
+  .rending_br2 {
+    display: none;
+  }
+
+  .br_mob {
+    display: block;
+  }
+  .br_pc {
+    display: none;
+  }
+  .mob_flex {
+    display: flex;
+  }
+}

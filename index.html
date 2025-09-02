@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="kr">
+
+<head>
+
+    <title>인증정보</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- basicseo -->
+    <!-- ogtag -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link crossorigin rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="/asset/img/fa.png">
+    <link crossorigin
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./asset/css/reset.css">
+    <link rel="stylesheet" href="./asset/css/headerFooter.css">
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <link rel="stylesheet" href="./asset/css/styleMob.css">
+    <link rel="stylesheet" href="./asset/css/splitting.css">
+    <link rel="stylesheet" href="./asset/css/splitting-cells.css">
+    <link rel="stylesheet" href="./asset/css/swiper-bundle.min.css">
+    <script src="./asset/js/gsap.min.js"></script>
+    <script src="./asset/js/ScrollTrigger.min.js"></script>
+    <script src="./asset/js/splitting.min.js"></script>
+    <script src="./asset/js/TextPlugin.min.js"></script>
+    <script src="./asset/js/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+
+    <!-- loading -->
+    <div class="loading"></div>
+    <!-- loading End -->
+    <!-- header -->
+    <header>
+        <div class="container header_con">
+            <div class="logo">
+                <a href="/">
+                    <img src="./asset/img/icons/logo_white.webp" alt="logo">
+                </a>
+            </div>
+            <div class="loginMenu ">
+                <div class="loginWrap pc">
+                    <button type="button" class="loginBtn loginBtn"><span>로그인</span></button>
+                    <button type="button" class="loginBtn signupBtn"><span>회원가입</span></button>
+                </div>
+                <div class="menu">
+                    <div class="menubar menubar_1"></div>
+                    <div class="menubar menubar_2"></div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <!-- header End -->
+    <div class="menuWrap">
+        <div class="menu_bg menu_bg_1"></div>
+        <div class="menu_bg menu_bg_2"></div>
+        <div class="menu_bg menu_bg_3"></div>
+        <div class="menu_bg menu_bg_4"></div>
+        <div class="menuCon">
+            <ul class="menuUl">
+                <li><a href="../about/" data-splitting class="menuUl_list">About </a></li>
+                <li><a href="../issuance/" data-splitting class="menuUl_list">발급안내</a></li>
+                <!-- <li><a href="" data-splitting class="menuUl_list">이용안내</a></li> -->
+                <!-- <li><a href="" data-splitting class="menuUl_list">공지사항</a></li> -->
+                <li>
+                    <div class="loginWrap mob_flex">
+                        <button type="button" class="loginBtn loginBtn"><span class="menuUl_list"
+                                data-splitting="">로그인</span></button>
+                        <button type="button" class="loginBtn signupBtn"><span class="menuUl_list"
+                                data-splitting="">회원가입</span></button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <main class="full_container">
+        <div class="fullWrap swiper-wrapper">
+            <!-- keyvisual -->
+            <section class="keyvisual swiper-slide">
+                <div class="slide_con">
+                    <div class="container keyvisual_con">
+                        <div class="mainTitle">
+                            <h1 class="mainTitle_h commonTitle_h" data-splitting>내 모든 정보를</h1>
+                            <h2 class="mainTitle_h commonTitle_h" data-splitting>손쉽고 빠르게 쏙!</h2>
+                            <h3 class="mainTitle_h commonTitle_h blue" data-splitting>정보인증 </h3>
+                            <p class="mainTitle_p commonTitle_p">은행에서 구인구직 사이트까지<br> 어디에서나 편리하게 이용 해 보세요.</p>
+                            <div class="keyvisual_btns pc">
+                                <button class="keyvisual_btn googlePlay">
+                                    <img src="./asset/img/icons/google.webp" alt="googlePlay">
+                                    <span>google Play</span>
+                                </button>
+                                <button class="keyvisual_btn appStore">
+                                    <img src="./asset/img/icons/apple.webp" alt="appStore">
+                                    <span>app Store</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="keyvisual_img">
+                            <img src="./asset/img/main/phone.webp" alt="phone" class="phoneImg">
+                            <img src="./asset/img/main/idCard.webp" alt="idCard" class="idCardImg idCardImg_1">
+                            <!-- <img src="./asset/img/main/idCard_2.webp" alt="idCard" class="idCardImg idCardImg_2">
+                            <img src="./asset/img/main/idCard_3.webp" alt="idCard" class="idCardImg idCardImg_3"> -->
+                        </div>
+                        <div class="keyvisual_btns mob_flex">
+                            <button class="keyvisual_btn googlePlay">
+                                <img src="./asset/img/icons/google.webp" alt="googlePlay">
+                                <span>google Play</span>
+                            </button>
+                            <button class="keyvisual_btn appStore">
+                                <img src="./asset/img/icons/apple.webp" alt="appStore">
+                                <span>app Store</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- keyvisual end-->
+            <!-- info -->
+            <section class="info swiper-slide bg_white">
+                <div class="slide_con">
+                    <div class="container info_con">
+                        <div class="infoTitle commonTitle">
+                            <h1 class="infoTitle_h commonTitle_h" data-splitting>내 정보의 주인은</h1>
+                            <h2 class="infoTitle_h commonTitle_h" data-splitting>바로 <span class="blue">나</span>입니다.</h2>
+
+                            <p class="infoTitle_p commonTitle_p">내 신원 정보와 학적 정보 및 자격증까지 한 번에<br> 필요한 정보만 선택해 저장하는 프리셋 지원
+                            </p>
+                        </div>
+                        <div class="keyvisual_img">
+                            <img src="./asset/img/main/phone.webp" alt="phone" class="infoPhoneImg">
+                            <div class="speechBubble speechBubble_white">
+                                <img src="./asset/img/icons/speechBubble_white.webp" alt="speechBubble_white">
+                                <p class="speechBubble_text infoTextAni">
+                                    맥주 사는데 이름, 주민번호, 주소까지<br> 다 보여줘야하나요?
+                                </p>
+                            </div>
+                            <div class="speechBubble speechBubble_blue">
+                                <img src="./asset/img/icons/speechBubble_blue.webp" alt="speechBubble_blue">
+                                <p class="speechBubble_text white infoTextAni_2">
+                                    기존 신분증과 달리 정보인증은 <br>필요한 정보만 골라서 제공할수 있습니다.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="swiper-slide issuance">
+                <div class="slide_con">
+                    <div class="container issuance_con">
+                        <div class="issuance_title">
+                            <h3 class="issuanceTitle_h commonTitle_h white" data-splitting>를 발급받고</h3>
+                            <h3 class="issuanceTitle_h commonTitle_h white" data-splitting>나를 더욱 쉽게 알리세요</h3>
+                        </div>
+                        <a href="" class="way wayAni">
+                            <p class="way_p white"> 발급방법 알아보기</p>
+                            <div class="way_arrows">
+                                <img src="./asset/img/icons/arrow_blue.webp" class="way_arrow way_arrow-blue"
+                                    alt="arrow_blue">
+                                <img src="./asset/img/icons/arrow_white.webp" class="way_arrow way_arrow-white"
+                                    alt="arrow_white">
+                            </div>
+                        </a>
+                        <div class="issuance_img">
+                            <img src="./asset/img/main/issuance.webp" alt="issuance" class="issuance_phone">
+                            <img src="./asset/img/icons/speechBubble_white2.webp" alt="speechBubble_white2"
+                                class="issuance_speechBubble issuance_speechBubble_1">
+                            <img src="./asset/img/icons/speechBubble_white2.webp" alt="speechBubble_white2"
+                                class="issuance_speechBubble issuance_speechBubble_2">
+                            <img src="./asset/img/icons/speechBubble_white2.webp" alt="speechBubble_white2"
+                                class="issuance_speechBubble issuance_speechBubble_3">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="swiper-slide qr">
+                <div class="slide_con">
+                    <div class="container qr_con">
+                        <div class="qr_title">
+                            <h3 class="qrTitle_h commonTitle_h white" data-splitting>발급한 를 <span class="blue">QR<img
+                                        src="./asset/img/icons/qr.webp" alt=""></span>로</h3>
+                            <h3 class="qrTitle_h commonTitle_h white" data-splitting>쉽고 간편하게 사용할 수 있어요.</h3>
+
+                        </div>
+                        <a href="" class="way wayAni2">
+                            <p class="way_p white">다양한 사용방법 알아보기</p>
+                            <div class="way_arrows">
+                                <img src="./asset/img/icons/arrow_blue.webp" class="way_arrow way_arrow-blue"
+                                    alt="arrow_blue">
+                                <img src="./asset/img/icons/arrow_white.webp" class="way_arrow way_arrow-white"
+                                    alt="arrow_white">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="swiper-slide ok bg_white">
+                <div class="slide_con">
+                    <div class="container ok_con">
+                        <div class="ok_title">
+                            <h3 class="okTitle_h commonTitle_h " data-splitting>언제, 어디서나</h3>
+                            <h3 class="okTitle_h commonTitle_h " data-splitting><span class="blue"></span>로 사용 가능해요.
+                            </h3>
+                            <p class="okTitle_p commonTitle_p">신분 인증이 필요한 모든 곳에서 언제든지<br> 하나로 OK</p>
+                        </div>
+                        <div class="okslideWrap">
+                            <div class="okPhone">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="./asset/img/main/phone_2.webp" alt="phone">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="okSlider">
+                                <div class="okslider_wrapper swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="okSlide_con">
+
+                                            <div class="okInner">
+                                                <div class="inner_img"><img src="./asset/img/icons/apple.webp" alt="">
+                                                </div>
+                                                <div class="okInnerTitle">
+                                                    <h4 class="okInnerTitle_h">관공서</h4>
+                                                    <p class="okInnerTitle_p">Lorem ipsum dolor, ?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="freeset swiper-slide">
+                <div class="slide_con">
+                    <div class="container freeset_con">
+                        <div class="freeset">
+                            <h1 class="freeset_h commonTitle_h" data-splitting>상황에 맞는 프리셋으로</h1>
+                            <h2 class="freeset_h commonTitle_h" data-splitting>커스텀하여 공유하세요</h2>
+                            <p class="freeset_p commonTitle_p">오픈할 정보만을 고르고 저장해<br> 소중한 개인정보를 지키세요</p>
+                        </div>
+                        <div class="freeset_contents">
+                            <a href="/" target="_blank" class="freeset_contentWrap">
+                                <div class="freeset_content">
+                                    <h4 class="freeset_content_h">관공서</h4>
+                                    <div class="freeset_content_texts">
+                                        <p class="freeset_content_p">주민등록등본</p>
+                                        <p class="freeset_content_p">가족관계증명서</p>
+                                        <p class="freeset_content_p">납세증명서</p>
+                                    </div>
+                                    <div class="content_img">
+                                        <img src="./asset/img/main/contentBox.webp" alt="contentBox">
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="/" target="_blank" class="freeset_contentWrap">
+                                <div class="freeset_content">
+                                    <h4 class="freeset_content_h">학적인증</h4>
+                                    <div class="freeset_content_texts">
+                                        <p class="freeset_content_p">고등학교</p>
+                                        <p class="freeset_content_p">대학교</p>
+                                        <p class="freeset_content_p">대학원</p>
+                                    </div>
+                                    <div class="content_img">
+                                        <img src="./asset/img/main/contentBox.webp" alt="contentBox">
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="/" target="_blank" class="freeset_contentWrap">
+                                <div class="freeset_content">
+                                    <h4 class="freeset_content_h">자격증</h4>
+                                    <div class="freeset_content_texts">
+                                        <p class="freeset_content_p">국가공인자격증</p>
+                                        <p class="freeset_content_p">기능사자격증</p>
+                                        <p class="freeset_content_p">산업기사자격증</p>
+                                    </div>
+                                    <div class="content_img">
+                                        <img src="./asset/img/main/contentBox.webp" alt="contentBox">
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <footer>
+                        <div class="container footer_con">
+                            <div class="footer_top">
+                                <ul class="footer_ul">
+                                    <li class="footer_list">
+                                        <a href="">이용약관</a>
+                                    </li>
+                                    <li class="footer_list">
+                                        <a href="">개인정보처리방침</a>
+                                    </li>
+                                    <li class="footer_list">
+                                        <a href="">고객센터</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <p class="copyright">© COPYRIGHT CO. LTD</p>
+                            <div class="footer_bottom">
+                                <ul class="footer_ul2">
+                                    <li class="footer_list2">사업자등록번호 : 234234234</li>
+                                    <li class="footer_list2">대표이사 : user</li>
+                                    <li class="footer_list2">대표전화 : 0234</li>
+                                    <li class="footer_list2">주소 : 서울 특별시 </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </footer>
+                </div>
+
+
+
+            </section>
+        </div>
+        <div class="swiper-pagination"></div>
+        </div>
+    </main>
+
+</body>
+<script src="./asset/js/common.js"></script>
+<script src="./asset/js/main.js"></script>
+
+</html>
